@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-editorial-bg: #0A0D14;
+  --color-editorial-card: #121622;
+  --color-editorial-muted: #6A7180;
+  --color-editorial-border: rgba(255, 255, 255, 0.1);
+  --color-editorial-text: #E0E2E6;
+}
+
+@layer base {
+  body {
+    background-color: #0A0D14;
+    color: #E0E2E6;
+    font-family: var(--font-sans);
+  }
+}
+
+/* Custom scrollbars */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
